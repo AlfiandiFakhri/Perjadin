@@ -71,7 +71,7 @@ DATA_PEGAWAI_JABATAN = {
     "Hengki Andrianto": "Asisten Deputi Pembiayaan dan Investasi Usaha Menengah",
     "Ira Dunggio": "Kepala Bidang Renbang Pembiayaan dan Investasi Usaha Menengah",
     "Nadia Wulandari": "Perencana Ahli Muda",
-    "Nurmina": "Pengembang Kewirausahaan Ahli Muda",
+    "Nurmina": "Pengembang Kewirausahaan Ahli Madya",
     "Feris Banda Mukti": "Analis Kebijakan Ahli Pertama",
     "Fakhri Alfiandi": "Pengembang Kewirausahaan Ahli Pertama",
     "Iqbal Mumtaz Fahmy": "Pengembang Kewirausahaan Ahli Pertama",
@@ -140,7 +140,7 @@ data_pegawai_sppd = {
     "Hengki Andrianto": {"pangkat": "IV", "jabatan": "Asisten Deputi Pembiayaan dan Investasi Usaha Menengah"},
     "Ira Dunggio": {"pangkat": "IV", "jabatan": "Kepala Bidang Renbang Pembiayaan dan Investasi Usaha Menengah"},
     "Nadia Wulandari": {"pangkat": "III", "jabatan": "Perencana Ahli Muda"},
-    "Nurmina": {"pangkat": "III", "jabatan": "Pengembang Kewirausahaan Ahli Muda"},
+    "Nurmina": {"pangkat": "IV", "jabatan": "Pengembang Kewirausahaan Ahli Madya"},
     "Feris Banda Mukti": {"pangkat": "III", "jabatan": "Analis Kebijakan Ahli Pertama"},
     "Fakhri Alfiandi": {"pangkat": "III", "jabatan": "Pengembang Kewirausahaan Ahli Pertama"},
     "Iqbal Mumtaz Fahmy": {"pangkat": "III", "jabatan": "Pengembang Kewirausahaan Ahli Pertama"},
@@ -952,8 +952,8 @@ if app_mode == "Nota Dinas & Surat Tugas":
     with col2:
         nomor_st = st.text_input(
             "Nomor Surat Tugas (ST)",
-            value="    /ST/  D.3.UMKM/TU.    /2026",
-            placeholder="Contoh:     /ST/  D.3.UMKM/TU.    /2026",
+            value="    /ST/SD.3.UMKM/TU.    /2026",
+            placeholder="Contoh:     /ST/SD.3.UMKM/TU.    /2026",
         )
     with col3:
         tujuan_memo = st.selectbox(
